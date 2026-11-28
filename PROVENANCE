@@ -1,1 +1,2 @@
-index.html = orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0
+index.html = orbitar-launch-promotional-v8.html+umami sha256 ca59cfca1a324851da37980da994139986f92b4f55d767083a48b5a005960524
+base: orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0; one change: the Umami script (cloud.umami.is, website 6cbca33b-84bf-4670-bb74-5d74797db53d, data-domains orbitarlabs.org) inserted before </head>
