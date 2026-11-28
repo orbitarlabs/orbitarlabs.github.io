@@ -1,2 +1,2 @@
-index.html = orbitar-launch-promotional-v8.html+umami sha256 ca59cfca1a324851da37980da994139986f92b4f55d767083a48b5a005960524
-base: orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0; one change: the Umami script (cloud.umami.is, website 6cbca33b-84bf-4670-bb74-5d74797db53d, data-domains orbitarlabs.org) inserted before </head>
+index.html = orbitar-launch-promotional-v8.html+umami+events sha256 2654e7164a35b73acb929b3c6842ad48d7d8b1958af0edf879930603c4b0b46c
+base: orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0; changes: the Umami script (cloud.umami.is, website 6cbca33b-84bf-4670-bb74-5d74797db53d, data-domains orbitarlabs.org) before </head> (sha256 ca59cfca1a324851da37980da994139986f92b4f55d767083a48b5a005960524), then 12 data-umami-event attributes on calls to action (removing every data-umami-event* attribute gives that file back)
