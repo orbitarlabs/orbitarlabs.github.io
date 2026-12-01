@@ -1,2 +1,10 @@
-index.html = orbitar-launch-promotional-v8.html+umami+events sha256 2654e7164a35b73acb929b3c6842ad48d7d8b1958af0edf879930603c4b0b46c
+index.html = index.html@867ab0b+benchmark-results+link-preview sha256 36fe6e69df867c00ae801ad9d0a6829c053a39743e03f6bcf15f551edf4b561e
+benchmark source: orbitarlabs/orbitaR 0ffe79e4447fc15d828f8c610e231a10c54607b7
+benchmarks/RESULTS.toml sha256 406403171d9765a64c335506286266643a5eb5bbb0ad8333b017961dd8314f7f
+assets/benchmarks/card-speed-dark.svg sha256 1e248e933b09cd834ed7bce331eef29c47f304f92e6d2272480331353cf46bcc
+assets/benchmarks/card-memory-dark.svg sha256 596147bd3edc500b0a68e787efac81bfc36a6798f55d2351c47c8fcce861d46a
+assets/benchmarks/speed-preview.png sha256 47a9ca412f0831f25603f23a0a4d35c232717cce4f7eb243c0aaecadd9ed2ac3 (rendered from card-speed-dark.svg)
+
+Previous page:
+index.html@867ab0b = orbitar-launch-promotional-v8.html+umami+events sha256 2654e7164a35b73acb929b3c6842ad48d7d8b1958af0edf879930603c4b0b46c
 base: orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0; changes: the Umami script (cloud.umami.is, website 6cbca33b-84bf-4670-bb74-5d74797db53d, data-domains orbitarlabs.org) before </head> (sha256 ca59cfca1a324851da37980da994139986f92b4f55d767083a48b5a005960524), then 12 data-umami-event attributes on calls to action (removing every data-umami-event* attribute gives that file back)
