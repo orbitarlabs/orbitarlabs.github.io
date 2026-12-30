@@ -1,10 +1,8 @@
-index.html = index.html@867ab0b+benchmark-results+link-preview sha256 36fe6e69df867c00ae801ad9d0a6829c053a39743e03f6bcf15f551edf4b561e
-benchmark source: orbitarlabs/orbitaR 0ffe79e4447fc15d828f8c610e231a10c54607b7
-benchmarks/RESULTS.toml sha256 406403171d9765a64c335506286266643a5eb5bbb0ad8333b017961dd8314f7f
-assets/benchmarks/card-speed-dark.svg sha256 1e248e933b09cd834ed7bce331eef29c47f304f92e6d2272480331353cf46bcc
-assets/benchmarks/card-memory-dark.svg sha256 596147bd3edc500b0a68e787efac81bfc36a6798f55d2351c47c8fcce861d46a
-assets/benchmarks/speed-preview.png sha256 47a9ca412f0831f25603f23a0a4d35c232717cce4f7eb243c0aaecadd9ed2ac3 (rendered from card-speed-dark.svg)
-
-Previous page:
-index.html@867ab0b = orbitar-launch-promotional-v8.html+umami+events sha256 2654e7164a35b73acb929b3c6842ad48d7d8b1958af0edf879930603c4b0b46c
-base: orbitar-launch-promotional-v8.html sha256 54ba7af2648b9856bc42c0cf11fa65f66f8d9b6377c372717f979b8dfdd26bd0; changes: the Umami script (cloud.umami.is, website 6cbca33b-84bf-4670-bb74-5d74797db53d, data-domains orbitarlabs.org) before </head> (sha256 ca59cfca1a324851da37980da994139986f92b4f55d767083a48b5a005960524), then 12 data-umami-event attributes on calls to action (removing every data-umami-event* attribute gives that file back)
+index.html = index.html@00afd44+research-status+2026-12-18-results sha256 ed593a10c7828d053d9c16a409a98ddd13d1b29777aad5518d2552bc7db84bdf
+benchmark engine: orbitarlabs/orbitaR d1e1df4723b8b428e3a73d74fb55ba34b98bf024
+data/benchmarks-2026-12-18.json sha256 7ef793fb3c33d2869fa3f426dd31bd9c8ad71da03aae48c31b0659f39e1d390c
+source record 11_speed_scaling.json sha256 ab29616091e3e996bb9c884f744c7f4ef2f69380db57f5cab9e56c1dc9d662e4 outcome fail
+source record 12_memory_scaling.json sha256 1c07aeef62f782f1088925c3947f08fcef1936b33b60e2801666d4c7b3ed9da4 outcome pass
+precision reference: orbitarlabs/orbitaR 631c179424c6f79da323426f4b71dff321dc0103
+assets/benchmarks/status-preview-20261230.svg sha256 d6a48b38d3a93eb33cf4490683fa948656d3c4d065a9646bc6b3e1cdaf3e2e2c
+assets/benchmarks/status-preview-20261230.png sha256 d2c6e7fad4a43c8a18bd644316eb867b1501f12794112b1ac9ae3da0fbee57e5 (rendered from status-preview-20261230.svg)
