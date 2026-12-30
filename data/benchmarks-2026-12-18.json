@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "benchmark_date_utc": "2026-12-18",
+  "engine_commit": "d1e1df4723b8b428e3a73d74fb55ba34b98bf024",
+  "engine_sha256": "d0227b34e1c831260e013bdd24aa239081a69ee6fa385789f3598b5a04a85e15",
+  "packaged_release": {
+    "version": "0.0.2",
+    "date_utc": "2026-11-30",
+    "platforms": [
+      "Linux x86-64",
+      "macOS arm64"
+    ]
+  },
+  "project_status": "development paused",
+  "case_11": {
+    "case": "11_speed_scaling",
+    "outcome": "fail",
+    "source_record_sha256": "ab29616091e3e996bb9c884f744c7f4ef2f69380db57f5cab9e56c1dc9d662e4",
+    "failed_exit_checks": [
+      {
+        "code": "qe",
+        "input": "held-out-al2o3",
+        "threads": 8,
+        "energy_bound_ha_per_atom": 3.674932217565499e-08,
+        "energy_change_ha_per_atom": 5.000003966415534e-10,
+        "energy_resolution_ha_per_atom": 2.5e-10,
+        "energy_scatter_ha_per_atom": 5.000003966415534e-10,
+        "passes": false,
+        "pressure_bound_gpa": 0.0025000000000000005,
+        "pressure_change_gpa": 0.0014710507848487708,
+        "pressure_resolution_gpa": 0.000147105078485,
+        "pressure_scatter_gpa": 0.0014710507848487708
+      }
+    ],
+    "speed_claim": null
+  },
+  "case_12": {
+    "case": "12_memory_scaling",
+    "outcome": "pass",
+    "source_record_sha256": "1c07aeef62f782f1088925c3947f08fcef1936b33b60e2801666d4c7b3ed9da4",
+    "scope": "Si 2, 8, 16, 32, 64, 128 atoms and one held-out Si32 variant",
+    "threads": [
+      8
+    ],
+    "time_to_accuracy_mev_per_atom": 0.1,
+    "confidence_level": 0.95,
+    "wall_time_is_a_judged_metric": false,
+    "comparisons": [
+      {
+        "code": "qe",
+        "g": 2.173606194824113,
+        "g_ci": [
+          2.0849074371949947,
+          2.259108337318763
+        ],
+        "g_judged": true,
+        "g_min": 1.0,
+        "g_point_min": null,
+        "g_resamples": 10000,
+        "g_seed": 2316557831640514561,
+        "g_wall": 1.5329713588713363,
+        "milestone": "m3",
+        "pairs": [
+          {
+            "in_r": true,
+            "input": "input",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              240971776.0,
+              147415552.0
+            ],
+            "medians_t_delta_s": [
+              3.372339449,
+              0.929045307
+            ],
+            "medians_wall_s": [
+              4.772960779,
+              2.1061345554999997
+            ],
+            "pss_ratio": 1.6346428360557237,
+            "shortest_run_s": 1.908080709,
+            "t_ratio": 3.629897727904889,
+            "threads": 8,
+            "wall_ratio": 2.266218350834138
+          },
+          {
+            "in_r": true,
+            "input": "si128",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              4501487616.0,
+              3126667264.0
+            ],
+            "medians_t_delta_s": [
+              42.363222081,
+              45.49824852
+            ],
+            "medians_wall_s": [
+              117.96974913950001,
+              179.190789193
+            ],
+            "pss_ratio": 1.4397079177018561,
+            "shortest_run_s": 103.375819678,
+            "t_ratio": 0.9310956676140641,
+            "threads": 8,
+            "wall_ratio": 0.6583471710280767
+          },
+          {
+            "in_r": true,
+            "input": "si16",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              760479232.0,
+              391510016.0
+            ],
+            "medians_t_delta_s": [
+              8.338523351500001,
+              3.172928288
+            ],
+            "medians_wall_s": [
+              19.6049441845,
+              9.345832591
+            ],
+            "pss_ratio": 1.9424259940261657,
+            "shortest_run_s": 9.061232054,
+            "t_ratio": 2.6280213716257808,
+            "threads": 8,
+            "wall_ratio": 2.097720453860845
+          },
+          {
+            "in_r": true,
+            "input": "si32",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              1471668224.0,
+              764930048.0
+            ],
+            "medians_t_delta_s": [
+              16.743388359,
+              8.288076462
+            ],
+            "medians_wall_s": [
+              37.505971771,
+              23.32162768
+            ],
+            "pss_ratio": 1.9239252371479594,
+            "shortest_run_s": 22.549970405,
+            "t_ratio": 2.020177834479057,
+            "threads": 8,
+            "wall_ratio": 1.6082055800575237
+          },
+          {
+            "in_r": true,
+            "input": "si64",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              3294759424.0,
+              1795154944.0
+            ],
+            "medians_t_delta_s": [
+              38.1437635975,
+              14.876097425
+            ],
+            "medians_wall_s": [
+              98.78393036,
+              57.217835423
+            ],
+            "pss_ratio": 1.835362142422398,
+            "shortest_run_s": 54.927342608000004,
+            "t_ratio": 2.5640974583426406,
+            "threads": 8,
+            "wall_ratio": 1.726453467344757
+          },
+          {
+            "in_r": true,
+            "input": "si8",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              445897728.0,
+              321954304.0
+            ],
+            "medians_t_delta_s": [
+              5.3137875139999995,
+              2.396564914
+            ],
+            "medians_wall_s": [
+              9.3159764295,
+              6.1024847184999995
+            ],
+            "pss_ratio": 1.3849720984006475,
+            "shortest_run_s": 4.680134767,
+            "t_ratio": 2.2172516517113627,
+            "threads": 8,
+            "wall_ratio": 1.5265874245056497
+          },
+          {
+            "in_r": true,
+            "input": "held-out-si32",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              1472372224.0,
+              736214528.0
+            ],
+            "medians_t_delta_s": [
+              19.461338269499997,
+              8.660906773499999
+            ],
+            "medians_wall_s": [
+              41.844849497,
+              27.901412216
+            ],
+            "pss_ratio": 1.999922805109328,
+            "shortest_run_s": 25.745978254,
+            "t_ratio": 2.2470324157103687,
+            "threads": 8,
+            "wall_ratio": 1.4997394817529761
+          }
+        ],
+        "r": 1.7209659633445875,
+        "r_min": 1.0,
+        "wall_stop": "1e-4 Ha energy_tolerance_ha from TUNED.toml timed_stop; 2e-10 Ry conv_thr from TUNED.toml timed_stop"
+      },
+      {
+        "code": "abinit",
+        "g": 4.050971084429989,
+        "g_ci": [
+          3.88932687802689,
+          4.222683465444786
+        ],
+        "g_judged": true,
+        "g_min": 1.0,
+        "g_point_min": null,
+        "g_resamples": 10000,
+        "g_seed": 2316557831640514561,
+        "g_wall": 2.384964235099739,
+        "milestone": "m3",
+        "pairs": [
+          {
+            "in_r": true,
+            "input": "input",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              196250624.0,
+              147415552.0
+            ],
+            "medians_t_delta_s": [
+              1.846050093,
+              0.929045307
+            ],
+            "medians_wall_s": [
+              2.589454998,
+              2.1061345554999997
+            ],
+            "pss_ratio": 1.3312748983228038,
+            "shortest_run_s": 1.908080709,
+            "t_ratio": 1.987039899013235,
+            "threads": 8,
+            "wall_ratio": 1.2294822243136594
+          },
+          {
+            "in_r": true,
+            "input": "si128",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              3666560000.0,
+              3126667264.0
+            ],
+            "medians_t_delta_s": [
+              842.850342678,
+              45.49824852
+            ],
+            "medians_wall_s": [
+              1723.352429888,
+              179.190789193
+            ],
+            "pss_ratio": 1.172673549954051,
+            "shortest_run_s": 176.628865052,
+            "t_ratio": 18.524896454145967,
+            "threads": 8,
+            "wall_ratio": 9.617416373069481
+          },
+          {
+            "in_r": true,
+            "input": "si16",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              621221376.0,
+              391510016.0
+            ],
+            "medians_t_delta_s": [
+              9.190153760000001,
+              3.172928288
+            ],
+            "medians_wall_s": [
+              15.742458706,
+              9.345832591
+            ],
+            "pss_ratio": 1.586731758096324,
+            "shortest_run_s": 9.061232054,
+            "t_ratio": 2.8964265580023096,
+            "threads": 8,
+            "wall_ratio": 1.684436196852052
+          },
+          {
+            "in_r": true,
+            "input": "si32",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              1080855552.0,
+              764930048.0
+            ],
+            "medians_t_delta_s": [
+              24.8323803505,
+              8.288076462
+            ],
+            "medians_wall_s": [
+              48.056136343,
+              23.32162768
+            ],
+            "pss_ratio": 1.4130122810916168,
+            "shortest_run_s": 22.549970405,
+            "t_ratio": 2.996157246419477,
+            "threads": 8,
+            "wall_ratio": 2.0605824345704504
+          },
+          {
+            "in_r": true,
+            "input": "si64",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              1934506496.0,
+              1795154944.0
+            ],
+            "medians_t_delta_s": [
+              133.0513794785,
+              14.876097425
+            ],
+            "medians_wall_s": [
+              257.1786129985,
+              57.217835423
+            ],
+            "pss_ratio": 1.07762647590157,
+            "shortest_run_s": 54.927342608000004,
+            "t_ratio": 8.943970698585284,
+            "threads": 8,
+            "wall_ratio": 4.494728105270498
+          },
+          {
+            "in_r": true,
+            "input": "si8",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              381814272.0,
+              321954304.0
+            ],
+            "medians_t_delta_s": [
+              5.1581294325,
+              2.396564914
+            ],
+            "medians_wall_s": [
+              8.696940943000001,
+              6.1024847184999995
+            ],
+            "pss_ratio": 1.1859269071923946,
+            "shortest_run_s": 4.680134767,
+            "t_ratio": 2.1523011550272577,
+            "threads": 8,
+            "wall_ratio": 1.4251475168196281
+          },
+          {
+            "in_r": true,
+            "input": "held-out-si32",
+            "losses": 0,
+            "medians_peak_pss_bytes": [
+              1090743296.0,
+              736214528.0
+            ],
+            "medians_t_delta_s": [
+              25.214737984,
+              8.660906773499999
+            ],
+            "medians_wall_s": [
+              46.58121402,
+              27.901412216
+            ],
+            "pss_ratio": 1.4815563324498806,
+            "shortest_run_s": 25.745978254,
+            "t_ratio": 2.911327721613421,
+            "threads": 8,
+            "wall_ratio": 1.6694930586089871
+          }
+        ],
+        "r": 1.3101894422135643,
+        "r_min": 1.0,
+        "wall_stop": "1e-4 Ha energy_tolerance_ha from TUNED.toml timed_stop; 1e-7 tolvrs from TUNED.toml timed_stop"
+      }
+    ],
+    "atoms_by_input": {
+      "input": 2,
+      "si128": 128,
+      "si16": 16,
+      "si32": 32,
+      "si64": 64,
+      "si8": 8,
+      "held-out-si32": 32
+    }
+  }
+}
